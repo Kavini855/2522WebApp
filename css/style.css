@@ -1,0 +1,34 @@
+/* This is how to pull font from your project to code */
+@font-face {
+  font-family: "MozillaHeadline-Regular";
+  src: url(../assets/FONTS/MozillaHeadline-VariableFont_wdth\,wght.ttf) format('truetype');
+}
+
+@font-face {
+  font-family: "PoppinsBlack-Regular";
+  src: url(../assets/FONTS/Poppins-Black.ttf) format('truetype');
+}
+
+.custom_title{
+  font-family: 'MozillaHeadline-Regular';
+}
+
+.magicbox{
+  background-color: red;
+  width: 100px;
+  height: 100px;
+}
+
+.magicbox:hover{
+  background-color: green;
+  transition: 1s;
+  cursor: pointer;
+}
+
+.Card{
+  width: 100px;
+  height: 300px;
+  border: 2px black;
+  border-radius: 3px;
+}
+
